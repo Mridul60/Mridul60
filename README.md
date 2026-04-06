@@ -47,7 +47,7 @@
 
 ### Let's connect
 
-[roy.mridul.cse@gmail.com](mailto:roy.mridul.cse@gmail.com) · [LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN]) · +91 93877 94423
+[roy.mridul.cse@gmail.com](mailto:roy.mridul.cse@gmail.com) · [LinkedIn](https://linkedin.com/in/[YOUR-LINKEDIN]) 
 <!--
 **Mridul60/Mridul60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
